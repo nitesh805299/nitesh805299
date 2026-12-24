@@ -8,13 +8,13 @@
 <div align="center">
 
 <!-- CUSTOM ANIMATED HERO BANNER (WITH ORBITAL RADAR & PHOTO SLOT) -->
-<img width="100%" src="./assets/hero-banner.svg" alt="Nitesh Kumar Chaurasia - Full Stack Developer, System Design & UI/UX Designer"/>
+<img width="100%" src="./hero-banner.svg" alt="Nitesh Kumar Chaurasia - Full Stack Developer, System Design & UI/UX Designer"/>
 
 <br/>
 
 <!-- DYNAMIC TYPING LINE -->
 <a href="https://nitesh-portfolio-kappa.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17.5&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=780&height=42&lines=Complete+Full-Stack+Developer+%E2%80%A2+MERN+%26+AWS;System+Designer+%E2%80%A2+Scalable+HLD+%26+LLD+Architecture;UI%2FUX+Designer+%E2%80%A2+Clean+%26+Modern+Interfaces;B.Tech+CSE+%40+AKGEC+Ghaziabad+%E2%80%A2+Problem+Solver" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=680&height=50&lines=Complete+Full-Stack+Developer+%E2%80%A2+MERN+%26+AWS;System+Designer+%E2%80%A2+Scalable+HLD+%26+LLD;UI%2FUX+Designer+%E2%80%A2+Clean+%26+Modern+Interfaces;B.Tech+CSE+%40+AKGEC+Ghaziabad" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -45,7 +45,7 @@
 <br/>
 
 <!-- SECTION 01: WHO AM I -->
-<img width="100%" src="./assets/section-about.svg" alt="01 // WHO AM I"/>
+<img width="100%" src="./section-about.svg" alt="01 // WHO AM I"/>
 
 I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg Engineering College (AKGEC), Ghaziabad**. I work across the entire product lifecycle as a **Complete Full Stack Developer**, **Frontend & Backend Engineer**, **System Designer**, and **UI/UX Designer** — turning ideas into scalable, cloud-ready, and visually refined applications.
 
@@ -79,7 +79,7 @@ I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg En
 <br/>
 
 <!-- SECTION 02: SELECTED WORK -->
-<img width="100%" src="./assets/section-projects.svg" alt="02 // SELECTED WORK"/>
+<img width="100%" src="./section-projects.svg" alt="02 // SELECTED WORK"/>
 
 <!-- 2x2 GLASS BENTO PROJECT CARDS -->
 <div align="center">
@@ -87,24 +87,24 @@ I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg En
   <tr>
     <td width="50%">
       <a href="https://github.com/nitesh805299/BooksBin">
-        <img width="100%" src="./assets/project-booksbin.svg" alt="BooksBin"/>
+        <img width="100%" src="./project-booksbin.svg" alt="BooksBin"/>
       </a>
     </td>
     <td width="50%">
       <a href="https://github.com/nitesh805299/ReviseX">
-        <img width="100%" src="./assets/project-revisex.svg" alt="ReviseX"/>
+        <img width="100%" src="./project-revisex.svg" alt="ReviseX"/>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <a href="https://github.com/nitesh805299/Green_Vatika-plantwebsite">
-        <img width="100%" src="./assets/project-green-vatika.svg" alt="Green Vatika"/>
+        <img width="100%" src="./project-green-vatika.svg" alt="Green Vatika"/>
       </a>
     </td>
     <td width="50%">
       <a href="https://nitesh-portfolio-kappa.vercel.app">
-        <img width="100%" src="./assets/project-portfolio.svg" alt="Nitesh Portfolio"/>
+        <img width="100%" src="./project-portfolio.svg" alt="Nitesh Portfolio"/>
       </a>
     </td>
   </tr>
@@ -151,7 +151,7 @@ I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg En
 <br/>
 
 <!-- SECTION 03: TOOLS & ARCHITECTURE -->
-<img width="100%" src="./assets/section-stack.svg" alt="03 // TOOLS & ARCHITECTURE"/>
+<img width="100%" src="./section-stack.svg" alt="03 // TOOLS & ARCHITECTURE"/>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,tailwind,js,ts,react,nodejs,express,mongodb,postgres,mysql,aws,git,github,figma,vercel,postman,vscode&theme=dark&perline=11" alt="Tech Stack Icons"/>
@@ -230,7 +230,7 @@ I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg En
 <br/>
 
 <!-- SECTION 04: GITHUB ACTIVITY & METRICS -->
-<img width="100%" src="./assets/section-metrics.svg" alt="04 // GITHUB ACTIVITY & METRICS"/>
+<img width="100%" src="./section-metrics.svg" alt="04 // GITHUB ACTIVITY & METRICS"/>
 
 <div align="center">
 
@@ -258,7 +258,7 @@ I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg En
 <br/>
 
 <!-- CUSTOM FOOTER BANNER -->
-<img width="100%" src="./assets/footer-banner.svg" alt="Footer Banner"/>
+<img width="100%" src="./footer-banner.svg" alt="Footer Banner"/>
 
 <div align="center">
   <br/>
