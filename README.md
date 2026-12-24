@@ -47,7 +47,7 @@
 <!-- SECTION 01: WHO AM I -->
 <img width="100%" src="./section-about.svg" alt="01 // WHO AM I"/>
 
-I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg Engineering College (AKGEC), Ghaziabad**. I work across the entire product lifecycle as a **Complete Full Stack Developer**, **Frontend & Backend Engineer**, **System Designer**, and **UI/UX Designer** — turning ideas into scalable, cloud-ready, and visually refined applications.
+I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg Engineering College (AKGEC), Ghaziabad**. I work across the entire product lifecycle as a **Complete Full Stack Developer**, **Frontend & Backend Engineer**, **System Designer**, and **UI/UX Designer** — turning ideas into scalable, cloud-ready, and visually refined applications. On campus, I serve as a **Full Stack Developer Member at AWS (AKGEC)** and as a **Photographer & Video Editor at Team Footprint**.
 
 <table>
   <tr>
@@ -59,6 +59,10 @@ I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg En
     <td><b>B.Tech in Computer Science &amp; Engineering (CSE)</b> — Ajay Kumar Garg Engineering College (AKGEC), Ghaziabad</td>
   </tr>
   <tr>
+    <td><b>Campus Roles</b></td>
+    <td><b>Full Stack Developer Member</b> — AWS @ AKGEC &nbsp;|&nbsp; <b>Photographer &amp; Video Editor</b> — Team Footprint, AKGEC</td>
+  </tr>
+  <tr>
     <td><b>Full Stack</b></td>
     <td>End-to-end <b>MERN</b> &amp; modern web apps — Frontend, Backend APIs, authentication, SQL/NoSQL databases &amp; <b>AWS</b> deployment</td>
   </tr>
@@ -67,8 +71,8 @@ I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg En
     <td>Scalable architecture, HLD &amp; LLD, caching, load balancing, database indexing, rate limiting &amp; fault tolerance</td>
   </tr>
   <tr>
-    <td><b>UI/UX Design</b></td>
-    <td>User-centric flows, wireframing, prototyping, design systems, typography, motion &amp; responsive interfaces</td>
+    <td><b>UI/UX &amp; Media</b></td>
+    <td>User-centric flows, wireframing, prototyping, design systems, motion, plus creative <b>photography &amp; video editing</b></td>
   </tr>
   <tr>
     <td><b>Problem Solving</b></td>
@@ -154,7 +158,7 @@ I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg En
 <img width="100%" src="./section-stack.svg" alt="03 // TOOLS & ARCHITECTURE"/>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,tailwind,js,ts,react,nodejs,express,mongodb,postgres,mysql,aws,git,github,figma,vercel,postman,vscode&theme=dark&perline=11" alt="Tech Stack Icons"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,tailwind,js,ts,react,nodejs,express,mongodb,postgres,mysql,aws,git,github,vercel,postman,vscode&theme=dark&perline=7" alt="Tech Stack Icons"/>
 </div>
 
 <br/>
@@ -222,7 +226,6 @@ I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg En
       <img src="https://img.shields.io/badge/Backend_Developer-0F172A?style=flat-square&color=6366F1" alt="Backend Developer"/>
       <img src="https://img.shields.io/badge/System_Designer-0F172A?style=flat-square&color=22D3EE" alt="System Designer"/>
       <img src="https://img.shields.io/badge/UI%2FUX_Designer-0F172A?style=flat-square&color=A855F7" alt="UI/UX Designer"/>
-      <img src="https://img.shields.io/badge/Figma-0F172A?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma"/>
     </td>
   </tr>
 </table>
@@ -251,7 +254,7 @@ I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg En
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nitesh805299&bg_color=0A0A0F&color=CBD5E1&line=8B5CF6&point=22D3EE&area=true&area_color=7C3AED&hide_border=false&border_color=1E293B&custom_title=Contribution%20Activity%20Graph" alt="Contribution Activity Graph"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nitesh805299&theme=tokyonight" alt="Contribution Activity Graph"/>
 
 </div>
 
@@ -262,12 +265,22 @@ I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg En
 
 <div align="center">
   <br/>
-  <sub>
-    <a href="https://nitesh-portfolio-kappa.vercel.app">Portfolio</a> •
-    <a href="https://github.com/nitesh805299">GitHub</a> •
-    <a href="https://www.linkedin.com/in/nitesh-kumar-chaurasia-38845a331">LinkedIn</a> •
-    <a href="https://leetcode.com/u/nitesh_805299/">LeetCode</a> •
-    <a href="mailto:niteshchaurasia515@gmail.com">Email</a> •
-    <a href="https://www.instagram.com/nitesh_805299">Instagram</a>
-  </sub>
+  <a href="https://nitesh-portfolio-kappa.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=vercel&logoColor=8B5CF6" alt="Portfolio"/>
+  </a>
+  <a href="https://github.com/nitesh805299">
+    <img src="https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/nitesh-kumar-chaurasia-38845a331">
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
+  </a>
+  <a href="https://leetcode.com/u/nitesh_805299/">
+    <img src="https://img.shields.io/badge/LeetCode-0F172A?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode"/>
+  </a>
+  <a href="mailto:niteshchaurasia515@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0F172A?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"/>
+  </a>
+  <a href="https://www.instagram.com/nitesh_805299">
+    <img src="https://img.shields.io/badge/Instagram-0F172A?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram"/>
+  </a>
 </div>
