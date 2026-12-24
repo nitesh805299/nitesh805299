@@ -47,7 +47,7 @@
 <!-- SECTION 01: WHO AM I -->
 <img width="100%" src="./section-about.svg" alt="01 // WHO AM I"/>
 
-I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg Engineering College (AKGEC), Ghaziabad**. I work across the entire product lifecycle as a **Complete Full Stack Developer**, **Frontend & Backend Engineer**, **System Designer**, and **UI/UX Designer** — turning ideas into scalable, cloud-ready, and visually refined applications. On campus, I serve as a **Full Stack Developer Member at AWS (AKGEC)** and as a **Photographer & Video Editor at Team Footprint**.
+I'm **Nitesh Kumar Chaurasiya**, a **B.Tech CSE** student at **Ajay Kumar Garg Engineering College (AKGEC), Ghaziabad**. I work across the entire product lifecycle as a **Complete Full Stack Developer**, **Frontend & Backend Engineer**, **System Designer**, and **UI/UX Designer** — turning ideas into scalable, cloud-ready, and visually refined applications. On campus, I serve as a **Full Stack Developer Member at AWS Cloud Club (AKGEC)** and as a **Photographer & Video Editor at Team Footprint**.
 
 <table>
   <tr>
