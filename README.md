@@ -1,21 +1,18 @@
 <!-- ============================================================ -->
-<!--  Nitesh Kumar Chaurasia (@nitesh805299) - Instant GitHub README -->
-<!--  1-Click Copy-Paste: Zero local asset uploads required!       -->
-<!--  Theme: MotionSites-Inspired Obsidian + Violet/Cyan Glow      -->
+<!--  Nitesh Kumar Chaurasia (@nitesh805299) - PRO Animated README -->
+<!--  1. (Optional) Embed photo: python embed_avatar.py --from-github -->
+<!--  2. Upload ./assets folder to nitesh805299/nitesh805299 repo   -->
+<!--  3. Paste this file into README.md & commit!                  -->
 <!-- ============================================================ -->
 
 <div align="center">
 
-<!-- HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07090F,45:2E1065,100:0891B2&height=205&section=header&text=Nitesh%20Kumar%20Chaurasia&fontSize=44&fontColor=F8FAFC&fontAlignY=38&desc=Full%20Stack%20Developer%20%20%E2%80%A2%20%20System%20Design%20%20%E2%80%A2%20%20UI%2FUX%20Designer&descSize=17&descColor=67E8F9&descAlignY=62&animation=fadeIn" alt="Nitesh Kumar Chaurasia Banner"/>
-
-<!-- PROFILE PHOTO + ANIMATED TYPING SUBTITLE -->
-<a href="https://github.com/nitesh805299">
-  <img src="https://github.com/nitesh805299.png?size=160" width="118" height="118" alt="Nitesh Kumar Chaurasia" style="border-radius: 50%; border: 3px solid #22D3EE;"/>
-</a>
+<!-- CUSTOM ANIMATED HERO BANNER (WITH ORBITAL RADAR & PHOTO SLOT) -->
+<img width="100%" src="./assets/hero-banner.svg" alt="Nitesh Kumar Chaurasia - Full Stack Developer, System Design & UI/UX Designer"/>
 
 <br/>
 
+<!-- DYNAMIC TYPING LINE -->
 <a href="https://nitesh-portfolio-kappa.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17.5&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=780&height=42&lines=Complete+Full-Stack+Developer+%E2%80%A2+MERN+%26+AWS;System+Designer+%E2%80%A2+Scalable+HLD+%26+LLD+Architecture;UI%2FUX+Designer+%E2%80%A2+Clean+%26+Modern+Interfaces;B.Tech+CSE+%40+AKGEC+Ghaziabad+%E2%80%A2+Problem+Solver" alt="Typing SVG"/>
 </a>
@@ -47,9 +44,8 @@
 
 <br/>
 
----
-
-### `01 // WHO AM I`
+<!-- SECTION 01: WHO AM I -->
+<img width="100%" src="./assets/section-about.svg" alt="01 // WHO AM I"/>
 
 I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg Engineering College (AKGEC), Ghaziabad**. I work across the entire product lifecycle as a **Complete Full Stack Developer**, **Frontend & Backend Engineer**, **System Designer**, and **UI/UX Designer** — turning ideas into scalable, cloud-ready, and visually refined applications.
 
@@ -82,40 +78,69 @@ I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg En
 
 <br/>
 
----
+<!-- SECTION 02: SELECTED WORK -->
+<img width="100%" src="./assets/section-projects.svg" alt="02 // SELECTED WORK"/>
 
-### `02 // SELECTED WORK`
+<!-- 2x2 GLASS BENTO PROJECT CARDS -->
+<div align="center">
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/nitesh805299/BooksBin">
+        <img width="100%" src="./assets/project-booksbin.svg" alt="BooksBin"/>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/nitesh805299/ReviseX">
+        <img width="100%" src="./assets/project-revisex.svg" alt="ReviseX"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/nitesh805299/Green_Vatika-plantwebsite">
+        <img width="100%" src="./assets/project-green-vatika.svg" alt="Green Vatika"/>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://nitesh-portfolio-kappa.vercel.app">
+        <img width="100%" src="./assets/project-portfolio.svg" alt="Nitesh Portfolio"/>
+      </a>
+    </td>
+  </tr>
+</table>
+</div>
 
 <table>
   <tr>
     <th align="left" width="22%">Project</th>
     <th align="left" width="56%">What It Does</th>
-    <th align="center" width="22%">Stack / Link</th>
+    <th align="center" width="22%">Stack</th>
   </tr>
   <tr>
     <td><b><a href="https://github.com/nitesh805299/BooksBin">BooksBin</a></b></td>
     <td>Single-seller online bookstore (INR ₹) planned with a curated catalogue of <b>~600 titles across 12 categories</b> — featuring Google Books / Open Library metadata, search &amp; filters, cart, wishlist, online payment &amp; COD, full order lifecycle tracking, ratings &amp; reviews, plus a protected admin dashboard for inventory, coupons &amp; moderation.</td>
-    <td align="center"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/><br/><img src="https://img.shields.io/badge/Full_Stack-8B5CF6?style=flat-square" alt="Full Stack"/></td>
+    <td align="center">TypeScript • Full Stack</td>
   </tr>
   <tr>
     <td><b><a href="https://github.com/nitesh805299/ReviseX">ReviseX</a></b></td>
     <td>Allows non-technical website owners and clients to <b>visually click and suggest edits</b> to any supported public website inside an <b>isolated Playwright/Chromium environment</b>, without touching the original live website.</td>
-    <td align="center"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/><br/><img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"/></td>
+    <td align="center">JavaScript • Playwright</td>
   </tr>
   <tr>
     <td><b><a href="https://github.com/nitesh805299/Green_Vatika-plantwebsite">Green Vatika</a></b></td>
     <td>Visually crafted botanical plant website focused on responsive layout, clean aesthetics, and smooth user experience.</td>
-    <td align="center"><img src="https://img.shields.io/badge/HTML%20%26%20CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS"/></td>
+    <td align="center">HTML • CSS • UI/UX</td>
   </tr>
   <tr>
     <td><b><a href="https://github.com/nitesh805299/Nitesh_Portfolio">Nitesh Portfolio</a></b></td>
     <td>Personal developer portfolio showcasing skills, projects, and contact details — deployed live on Vercel.</td>
-    <td align="center"><a href="https://nitesh-portfolio-kappa.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo"/></a></td>
+    <td align="center">Frontend • Vercel</td>
   </tr>
   <tr>
     <td><b><a href="https://github.com/nitesh805299/Weather-app">Weather App</a></b></td>
     <td>Lightweight weather interface for exploring forecast layouts and responsive frontend design.</td>
-    <td align="center"><img src="https://img.shields.io/badge/Web_UI-0891B2?style=flat-square" alt="Web UI"/></td>
+    <td align="center">HTML • CSS • UI</td>
   </tr>
 </table>
 
@@ -125,9 +150,8 @@ I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg En
 
 <br/>
 
----
-
-### `03 // TOOLS & ARCHITECTURE`
+<!-- SECTION 03: TOOLS & ARCHITECTURE -->
+<img width="100%" src="./assets/section-stack.svg" alt="03 // TOOLS & ARCHITECTURE"/>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,tailwind,js,ts,react,nodejs,express,mongodb,postgres,mysql,aws,git,github,figma,vercel,postman,vscode&theme=dark&perline=11" alt="Tech Stack Icons"/>
@@ -205,9 +229,8 @@ I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg En
 
 <br/>
 
----
-
-### `04 // GITHUB ACTIVITY & METRICS`
+<!-- SECTION 04: GITHUB ACTIVITY & METRICS -->
+<img width="100%" src="./assets/section-metrics.svg" alt="04 // GITHUB ACTIVITY & METRICS"/>
 
 <div align="center">
 
@@ -234,18 +257,17 @@ I'm **Nitesh Kumar Chaurasia**, a **B.Tech CSE** student at **Ajay Kumar Garg En
 
 <br/>
 
-<!-- FOOTER BANNER -->
+<!-- CUSTOM FOOTER BANNER -->
+<img width="100%" src="./assets/footer-banner.svg" alt="Footer Banner"/>
+
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:2E1065,100:07090F&height=120&section=footer&text=Let's%20Build%20Something%20Great%20Together&fontSize=22&fontColor=F8FAFC&fontAlignY=68" alt="Footer Banner"/>
-
-<sub>
-  <a href="https://nitesh-portfolio-kappa.vercel.app">Portfolio</a> •
-  <a href="https://github.com/nitesh805299">GitHub</a> •
-  <a href="https://www.linkedin.com/in/nitesh-kumar-chaurasia-38845a331">LinkedIn</a> •
-  <a href="https://leetcode.com/u/nitesh_805299/">LeetCode</a> •
-  <a href="mailto:niteshchaurasia515@gmail.com">Email</a> •
-  <a href="https://www.instagram.com/nitesh_805299">Instagram</a>
-</sub>
-
+  <br/>
+  <sub>
+    <a href="https://nitesh-portfolio-kappa.vercel.app">Portfolio</a> •
+    <a href="https://github.com/nitesh805299">GitHub</a> •
+    <a href="https://www.linkedin.com/in/nitesh-kumar-chaurasia-38845a331">LinkedIn</a> •
+    <a href="https://leetcode.com/u/nitesh_805299/">LeetCode</a> •
+    <a href="mailto:niteshchaurasia515@gmail.com">Email</a> •
+    <a href="https://www.instagram.com/nitesh_805299">Instagram</a>
+  </sub>
 </div>
