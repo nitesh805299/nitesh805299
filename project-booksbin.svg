@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 166" width="560" height="166" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="560" y2="166" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.9" cy="0.1" r="0.65">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="558" height="164" rx="14" fill="url(#bg)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="1" y="1" width="558" height="164" rx="14" fill="url(#glow)"/>
+  <rect x="24" y="22" width="176" height="22" rx="6" fill="#1E1B4B" stroke="#8B5CF6" stroke-opacity="0.6"/>
+  <text x="112" y="37" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600">TYPESCRIPT • E-COMMERCE</text>
+  <text x="536" y="37" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">★ 1  •  01</text>
+  <text x="24" y="76" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="24" font-weight="700">BooksBin</text>
+  <text x="24" y="102" fill="#94A3B8" font-family="'Segoe UI', Inter, sans-serif" font-size="13">Online bookstore — ~600 titles across 12 categories (INR ₹).</text>
+  <text x="24" y="121" fill="#64748B" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Cart, wishlist, COD/online payments, reviews &amp; admin dashboard.</text>
+  <text x="24" y="146" fill="#67E8F9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">github.com/nitesh805299/BooksBin  ↗</text>
+</svg>

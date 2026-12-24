@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" fill="none">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#07090F"/>
+    </linearGradient>
+    <linearGradient id="fborder" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="128" rx="16" fill="url(#fbg)" stroke="url(#fborder)" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="600" y="54" text-anchor="middle" fill="#F1F5F9" font-family="'Segoe UI', Inter, -apple-system, sans-serif" font-size="22" font-weight="700">Building scalable systems &amp; thoughtful digital experiences.</text>
+  <text x="600" y="88" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.2">B.TECH CSE @ AKGEC   •   FULL STACK   •   SYSTEM DESIGN   •   UI/UX   •   LEETCODE</text>
+</svg>
